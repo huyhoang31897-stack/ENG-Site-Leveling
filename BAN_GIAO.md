@@ -169,5 +169,5 @@ python tools\gui_telegram.py --env C:\Users\CTC\AppData\Local\hermes\.env --tin 
 1. Đóng gói lại bản Windows (exe) 2.4 kèm `baocao_a3.py`, cập nhật link tải trong README.
 2. Thêm nút "Báo cáo A3" vào `sannen_gui.py` và lệnh AutoCAD trong `sannen.lsp`.
 3. Cho `baocao_a3.py` đọc số hiệu điểm thật (từ layer số hiệu) thay cho N1, N2...
-4. Tách thư mục `docs/timtim-sapa` (không liên quan, nặng repo) sang repo khác.
+4. (Xong 22/12/2026) Trang `timtim-sapa` đã tách sang repo `huyhoang31897-stack.github.io`; repo này đổi tên từ SanNenPro thành ENG-Site-Leveling.
 5. Cân nhắc chuyển repo sang Private nếu cần lưu số liệu dự án cùng code.

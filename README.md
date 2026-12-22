@@ -4,7 +4,7 @@ Tính khối lượng san nền từ DWG/DXF. Đọc điểm cao độ và ranh 
 
 ![Mô hình 3D khu đất mẫu: nền, khối đắp, khối đào và hình tách khối](docs/preview.png)
 
-**[Tải bản Windows 2.3](https://github.com/huyhoang31897-stack/SanNenPro/raw/main/ban-chay/SanNenPro_v2.3.zip)** · [Trang giới thiệu, có video](https://huyhoang31897-stack.github.io/SanNenPro/) · [Xem 3D mẫu](https://huyhoang31897-stack.github.io/SanNenPro/mau3d.html) · [File mẫu](mau/)
+**[Tải bản Windows 2.3](https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/ban-chay/SanNenPro_v2.3.zip)** · [Trang giới thiệu, có video](https://huyhoang31897-stack.github.io/ENG-Site-Leveling/) · [Xem 3D mẫu](https://huyhoang31897-stack.github.io/ENG-Site-Leveling/mau3d.html) · [File mẫu](mau/)
 
 Giải nén là chạy, không cần cài Python. Đọc file DWG cần máy có AutoCAD; không có thì lưu bản vẽ sang DXF. File chưa ký số nên Windows có thể cảnh báo khi mở lần đầu.
 
@@ -102,7 +102,7 @@ Trợ lý AI chạy được Python có thể làm từ đầu đến cuối mà
 Điền thông số rồi dán đoạn này cho AI cùng file bản vẽ. AI mặc định xuất cả mô hình 3D:
 
 ```text
-Dùng tool SanNenPro tại https://github.com/huyhoang31897-stack/SanNenPro
+Dùng tool SanNenPro tại https://github.com/huyhoang31897-stack/ENG-Site-Leveling
 để tính khối lượng san nền cho bản vẽ tôi gửi.
 Đọc file AGENTS.md trong repo và làm đúng quy trình đó.
 
@@ -140,4 +140,4 @@ python test_sannen.py
 
 ## Tác giả
 
-Hoàng HH. Báo lỗi hoặc góp ý tại [Issues](https://github.com/huyhoang31897-stack/SanNenPro/issues). Giấy phép [MIT](LICENSE).
+Hoàng HH. Báo lỗi hoặc góp ý tại [Issues](https://github.com/huyhoang31897-stack/ENG-Site-Leveling/issues). Giấy phép [MIT](LICENSE).

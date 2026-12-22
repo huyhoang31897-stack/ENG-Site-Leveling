@@ -8,8 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="SanNenPro: tính khối lượng san nền từ DWG/DXF">
 <meta property="og:description" content="Đọc điểm cao độ và ranh giới trong bản vẽ, tính đào đắp theo lưới ô và TIN, xuất Excel, DWG, PDF.">
-<meta property="og:url" content="https://huyhoang31897-stack.github.io/SanNenPro/">
-<meta property="og:image" content="https://huyhoang31897-stack.github.io/SanNenPro/preview.png?v=4">
+<meta property="og:url" content="https://huyhoang31897-stack.github.io/ENG-Site-Leveling/">
+<meta property="og:image" content="https://huyhoang31897-stack.github.io/ENG-Site-Leveling/preview.png?v=4">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +49,7 @@ footer{max-width:760px;margin:0 auto;padding:18px 20px 36px;font-size:15px;color
 <tr><td colspan="2" class="name">SanNenPro</td></tr>
 <tr><td colspan="2" class="what">Tính khối lượng san nền từ DWG/DXF</td></tr>
 <tr><td>Phiên bản 2.3</td><td>Windows</td></tr>
-<tr><td colspan="2" class="dl"><a href="https://github.com/huyhoang31897-stack/SanNenPro/raw/main/ban-chay/SanNenPro_v2.3.zip">Tải về</a></td></tr>
+<tr><td colspan="2" class="dl"><a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/ban-chay/SanNenPro_v2.3.zip">Tải về</a></td></tr>
 </table>
 </div>
 <main>
@@ -81,11 +81,11 @@ footer{max-width:760px;margin:0 auto;padding:18px 20px 36px;font-size:15px;color
 <h2>Thử với file mẫu</h2>
 <p>Trong bản tải về có thư mục <b>Mau</b>. Chọn file mẫu, nhập cao độ thiết kế −0,6 rồi bấm CHẠY. Có thể xem kết quả trước khi tải chương trình:</p>
 <ul>
-<li><a href="https://github.com/huyhoang31897-stack/SanNenPro/raw/main/mau/Khu_dat_mau.dxf">Khu_dat_mau.dxf</a>: 620 điểm cao độ, 3 khu</li>
-<li><a href="https://github.com/huyhoang31897-stack/SanNenPro/raw/main/mau/Khu_dat_mau_day_du.dxf">Khu_dat_mau_day_du.dxf</a>: thêm hố móng, 20 cọc, tường chắn</li>
-<li><a href="https://github.com/huyhoang31897-stack/SanNenPro/raw/main/mau/SanNen_KhoiLuong.xlsx">SanNen_KhoiLuong.xlsx</a></li>
-<li><a href="https://github.com/huyhoang31897-stack/SanNenPro/raw/main/mau/SanNen_MatBang.dwg">SanNen_MatBang.dwg</a></li>
-<li><a href="https://github.com/huyhoang31897-stack/SanNenPro/raw/main/mau/SanNen_BaoCao.pdf">SanNen_BaoCao.pdf</a></li>
+<li><a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/mau/Khu_dat_mau.dxf">Khu_dat_mau.dxf</a>: 620 điểm cao độ, 3 khu</li>
+<li><a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/mau/Khu_dat_mau_day_du.dxf">Khu_dat_mau_day_du.dxf</a>: thêm hố móng, 20 cọc, tường chắn</li>
+<li><a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/mau/SanNen_KhoiLuong.xlsx">SanNen_KhoiLuong.xlsx</a></li>
+<li><a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/mau/SanNen_MatBang.dwg">SanNen_MatBang.dwg</a></li>
+<li><a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/raw/main/mau/SanNen_BaoCao.pdf">SanNen_BaoCao.pdf</a></li>
 </ul>
 
 <h2>Bản vẽ cần có</h2>
@@ -139,9 +139,9 @@ footer{max-width:760px;margin:0 auto;padding:18px 20px 36px;font-size:15px;color
 <p>Mở SanNenPro.exe một lần, dùng APPLOAD nạp <b>sannen.lsp</b>. Lệnh <b>SANNEN</b> mở chương trình với bản vẽ đang mở, lệnh <b>SANNENKQ</b> chèn mặt bằng kết quả đúng tọa độ, lệnh <b>SANNEN3D</b> chèn mô hình 3D.</p>
 
 <h2>Để AI chạy</h2>
-<p>Đây là cách dùng chính. Trợ lý AI chạy được Python làm từ đầu đến cuối mà không cần mở giao diện, mặc định xuất cả mô hình 3D. Tài liệu riêng cho AI nằm ở <a href="https://github.com/huyhoang31897-stack/SanNenPro/blob/main/AGENTS.md">AGENTS.md</a>: cách cài, quy trình, tham số, mã thoát và cấu trúc kết quả JSON. Máy không có AutoCAD thì đưa bản vẽ dạng DXF.</p>
+<p>Đây là cách dùng chính. Trợ lý AI chạy được Python làm từ đầu đến cuối mà không cần mở giao diện, mặc định xuất cả mô hình 3D. Tài liệu riêng cho AI nằm ở <a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/blob/main/AGENTS.md">AGENTS.md</a>: cách cài, quy trình, tham số, mã thoát và cấu trúc kết quả JSON. Máy không có AutoCAD thì đưa bản vẽ dạng DXF.</p>
 <p>Điền thông số rồi dán đoạn này cho AI cùng file bản vẽ:</p>
-<pre id="prompt">Dùng tool SanNenPro tại https://github.com/huyhoang31897-stack/SanNenPro
+<pre id="prompt">Dùng tool SanNenPro tại https://github.com/huyhoang31897-stack/ENG-Site-Leveling
 để tính khối lượng san nền cho bản vẽ tôi gửi.
 Đọc file AGENTS.md trong repo và làm đúng quy trình đó.
 
@@ -163,7 +163,7 @@ Thiếu thông số thì hỏi tôi, không tự đoán. Trả về bảng khố
 </ul>
 <p>Xem sheet Kiểm tra trong file Excel và tự rà lại số liệu trước khi dùng. File chưa ký số nên Windows có thể cảnh báo khi mở lần đầu.</p>
 </main>
-<footer>Hoàng HH. Báo lỗi hoặc góp ý tại <a href="https://github.com/huyhoang31897-stack/SanNenPro/issues">GitHub Issues</a>. Mã nguồn <a href="https://github.com/huyhoang31897-stack/SanNenPro">trên GitHub</a>, giấy phép MIT. Hình và video dùng khu đất giả lập.</footer>
+<footer>Hoàng HH. Báo lỗi hoặc góp ý tại <a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling/issues">GitHub Issues</a>. Mã nguồn <a href="https://github.com/huyhoang31897-stack/ENG-Site-Leveling">trên GitHub</a>, giấy phép MIT. Hình và video dùng khu đất giả lập.</footer>
 <script>
 document.getElementById("copy").onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(function(){b.textContent="Đã sao chép";setTimeout(function(){b.textContent="Sao chép"},1500)})}
 </script>

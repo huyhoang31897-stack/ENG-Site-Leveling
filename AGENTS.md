@@ -16,8 +16,8 @@ Người dùng chính của tool là AI: người dùng mô tả việc cần l�
 Cần Python 3.10 trở lên.
 
 ```bash
-git clone https://github.com/huyhoang31897-stack/SanNenPro
-cd SanNenPro
+git clone https://github.com/huyhoang31897-stack/ENG-Site-Leveling
+cd ENG-Site-Leveling
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt   # Linux, macOS: .venv/bin/python
 python test_sannen.py                                     # dòng cuối phải là TONG: n / n (hai số bằng nhau)

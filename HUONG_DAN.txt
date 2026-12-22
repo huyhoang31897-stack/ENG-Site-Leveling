@@ -68,4 +68,4 @@ CHƯA LÀM ĐƯỢC
 - Cọc chỉ tính đất khoan của cọc tròn, không trừ thể tích cọc nằm trong hố móng.
 Xem sheet Kiểm tra trong file Excel và tự rà lại số liệu trước khi dùng.
 
-Báo lỗi: https://github.com/huyhoang31897-stack/SanNenPro/issues
+Báo lỗi: https://github.com/huyhoang31897-stack/ENG-Site-Leveling/issues
